@@ -1,1 +1,3 @@
-print("Sanjeeb Kumar Pattanaik")
+print("Sanjeeb")
+print("kumar")
+print("pattanaik")
